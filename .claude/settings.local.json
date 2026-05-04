@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug *)",
+      "Bash(/c/Program Files/Android/Android Studio/jbr/bin/java *)"
+    ]
+  }
+}
